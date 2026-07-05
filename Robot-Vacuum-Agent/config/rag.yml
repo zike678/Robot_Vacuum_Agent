@@ -1,0 +1,3 @@
+chat_model_name: qwen3-max
+embedding_model_name: text-embedding-v4
+api_key: sk-33e074bd558c438fb4ff0154db24fd8d
